@@ -1,0 +1,12 @@
+# One symbol per line. Stooq uses ".us" suffix for US equities — the
+# fetch script adds it automatically when missing.
+AAPL
+MSFT
+NVDA
+AMZN
+META
+GOOGL
+TSLA
+AMD
+SPY
+QQQ
